@@ -1,8 +1,23 @@
 <!DOCTYPE html>
-<html>
-    <head>
-    <title>
-        Hola, soy mayumi
-    </title>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cobijo</title>
 </head>
+<body>
+    <main>
+        <h1>Cobijo</h1>
+        <p>Construye tu primera página web y dale cobijo a una historia</p>
+
+        <form id="form-correo" class="form-correo">
+            <label for="correo" class="solo-lectores">Tu correo</label>
+            <input id="correo" class="campo" type="email" placeholder="tu@correo.com" required>
+            <button class="boton" type="submit">¡Quiero participar</button>
+        </form>
+        <p id="mensaje" class="mensaje" aria-live="polite"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
 </html>
