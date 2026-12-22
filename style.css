@@ -1,7 +1,16 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     padding: 40px 20px;
-    background: #CDE3EA;
+    min-height: 100vh;
+    background-color: #DCEAEE;
+    background-image: url("Fondo.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
     color: #2B1A17;
     font-family: "Nunito", sans-serif;
     text-align: left;
@@ -13,7 +22,7 @@ h1 {
 
 .logo {
     display: block;
-    width: min(710px, 90%);
+    width: min(750px, 90%);
     height: auto;
     margin: 0;
 }
@@ -32,7 +41,7 @@ h1 {
     gap: 10px;
     max-width: 480px;
     margin-top: 24px;
-    margin-left: 120px;
+    margin-left: 500px;
     padding: 8px 8px 8px 24px;
     background: #F6EEDB;
     border: 5px solid #5A0F1A;
@@ -41,11 +50,6 @@ h1 {
     inset 0 5px 0 rgba(255, 255, 255, 0.55),
     inset 0 -5px 0 rgba(90, 15, 26, 0.15),
     4px 5px 0 rgba(90, 15, 26, 0.3);
-}
-
-.form-correo:focus-within {
-    outline: 4px solid #F0DE8E;
-    outline-offset: 3px;
 }
 
 .campo {
@@ -100,5 +104,6 @@ main p {
     font-size: clamp(1.8rem, 3.2vw, 2.6rem);
     font-weight: 400;
     line-height: 1.15;
-    margin-left: 80px;
+    margin-left: 450px;
+    margin-top: -10px;
 }
