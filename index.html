@@ -17,9 +17,24 @@
             <label for="correo" class="solo-lectores">Tu correo</label>
             <input id="correo" class="campo" type="email" placeholder="tu@correo.com" required>
             <button class="boton" type="submit">¡Quiero participar!</button>
+
+            <div class="cartel" aria-hidden="true">
+                <svg class="flecha" viewBox="0 0 64 56">
+                    <path d="M60 38C46 14 24 16 9 32M22 28L9 32L12 18" fill="none" stroke="#F6EEDB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M60 38C46 14 24 16 9 32M22 28L9 32L12 18" fill="none" stroke="#5A0F1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="cartel-texto">¡anótate aquí!</span>
+            </div>
         </form>
         <p id="mensaje" class="mensaje" aria-live="polite"></p>
     </main>
+
+    <nav class="botones" aria-label="Secciones">
+        <a href="#" class="boton-objeto">
+            <img src="carta.png" alt="">
+            <span class="etiqueta">¿Qué es Cobijo?</span>
+        </a>
+    </nav>
 
     <script src="script.js"></script>
 </body>
