@@ -22,7 +22,7 @@ h1 {
 
 .logo {
     display: block;
-    width: min(750px, 90%);
+    width: min(700px, 90%);
     height: auto;
     margin: 0;
 }
@@ -141,8 +141,9 @@ main p {
 .botones {
     position: absolute;
     top: 30%;
-    right: 16%;
+    right: 13%;
     display: flex;
+    align-items: flex-start;
     gap: 40px;
 }
 
@@ -155,16 +156,42 @@ main p {
     transition: transform 0.15s;
 }
 
+.boton-objeto:hover,
+.boton-objeto:focus-visible {
+    transform: scale(1.1);
+}
+
 .boton-objeto img {
     display: block;
     width: 140px;
     height: auto;
+    filter:
+        drop-shadow(0 0 0 transparent)
+        drop-shadow(0 0 0 transparent)
+        drop-shadow(0 0 0 transparent)
+        drop-shadow(0 0 0 transparent);
+    transition: filter 0.15s;
+}
+
+.boton-objeto:hover img,
+.boton-objeto:focus-visible img {
+    filter:
+        drop-shadow(4px 0 0 #fff)
+        drop-shadow(-4px 0 0 #fff)
+        drop-shadow(0 4px 0 #fff)
+        drop-shadow(0 -4px 0 #fff);
 }
 
 .boton-objeto:focus-visible {
-    outline: 4px solid #F0DE8E;
-    outline-offset: 4px;
-    border-radius: 16px;
+    display: block;
+    width: 140px;
+    height: auto;
+    filter:
+        drop-shadow(0 0 0 transparent)
+        drop-shadow(0 0 0 transparent)
+        drop-shadow(0 0 0 transparent)
+        drop-shadow(0 0 0 transparent);
+    transition: transform 0.15s, filter 0.15s;
 }
 
 .etiqueta {
@@ -175,4 +202,9 @@ main p {
     white-space: nowrap;
     padding: 2px 12px;
     border-radius: 12px;
+}
+
+.subida {
+  position: relative;
+  top: -30px;
 }
