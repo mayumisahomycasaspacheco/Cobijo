@@ -209,13 +209,29 @@ main p {
   top: -30px;
 }
 
+.panel::after {
+    content: "♥";
+    position: absolute;
+    top: -34px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 52px;
+    background: #86001F;
+    clip-path: polygon(0% 100%, 18% 14%, 28% 0%, 72% 0%, 82% 14%, 100% 100%);
+    color: #F6EEDB;
+    font-size: 28px;
+    line-height: 46px;
+    text-align: center;
+}
+
 .panel {
     position: fixed;
     left: 5%;
     top: 50%;
     transform: translateY(-50%);
     width: 430px;
-    max-width: 90;
+    max-width: 90%;
     padding: 90px 52px 60px;
     box-sizing: border-box;
     z-index: 10;
@@ -236,6 +252,35 @@ main p {
     border: 8px solid #F0DE8F;
     border-radius: 30px 24px 34px 26px / 26px 34px 24px 30px;
     pointer-events: none;
+}
+
+.panel-titulo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 22px;
+    text-align: center;
+    font-family: "Lilita One", cursive;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 1;
+    color: #86001F;
+}
+
+.panel-titulo::before,
+.panel-titulo::after {
+    content: "";
+    width: 26px;
+    height: 26px;
+    border: 4px solid #86001F;
+    border-color: #86001F #86001F #86001F transparent;
+    border-radius: 50%;
+    transform: rotate(-30deg);
+}
+
+.panel-titulo::after {
+    transform: scaleX(-1) rotate(-30deg);
 }
 
 .panel .cerrar {
@@ -291,9 +336,13 @@ main p {
 }
 
 .panel-lista li.sub::before {
-    content: "↳";
-    left: 24px;
-    color: #5C7A8E;
+    content: "";
+    left: 26px;
+    top: 4px;
+    width: 9px;
+    height: 9px;
+    border-left: 2px solid #5C7A8E;
+    border-bottom: 2px solid #5C7A8E;
 }
 
 .panel-lista b {
