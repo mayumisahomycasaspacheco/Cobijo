@@ -349,3 +349,76 @@ main p {
     background: linear-gradient(transparent 58%, #F0DE8F 58%);
     font-weight: 600;
 }
+
+.pasos {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    counter-reset: paso;
+}
+
+.pasos li {
+    position: relative;
+    padding-left: 48px;
+    margin-bottom: 16px;
+    font: 600 18px/1.25 "Nunito", sans-serif;
+    color: #45000E;
+    counter-increment: paso;
+}
+
+.pasos li::before {
+    content: counter(paso);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #86001F;
+    color: #F6EEDB;
+    font: 400 20px/34px "Lilita One", sans-serif;
+    text-align: center;
+}
+
+.pasos b {
+    display: block;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-size: 21px;
+    color: #86001F;
+}
+
+.preguntas details {
+    margin-bottom: 10px;
+    background: #F6EEDB;
+    border: 3px solid #5A0F1A;
+    border-radius: 20px 16px 22px 18px / 18px 22px 16px 20px;
+    padding: 8px 14px;
+}
+
+.preguntas summary {
+    cursor: pointer;
+    list-style: none;
+    font: 800 17px/1.25 "Nunito", sans-serif;
+    color: #5A0F1A;
+}
+
+.preguntas summary::-webkit-details-marker {
+    display: none;
+}
+
+.preguntas summary::before {
+    content: "♥";
+    color: #B5272D;
+    margin-right: 8px;
+}
+
+.preguntas details[open] {
+    background: #FFFBF2;
+}
+
+.preguntas p {
+    margin: 8px 0 2px;
+    font: 600 16px/1.3 "Nunito", sans-serif;
+    color: #45000E;
+}

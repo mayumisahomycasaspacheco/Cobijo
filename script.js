@@ -15,14 +15,26 @@ form.addEventListener("submit", function (evento) {
     form.reset();
 });
 
-const panel = document.getElementById("panel-que-es");
-const botonCarta = document.querySelector(".botones a:first-child");
+const botones = document.querySelectorAll(".botones a");
+const paneles = document.querySelectorAll(".panel");
 
-botonCarta.addEventListener("click", function (e) {
-    e.preventDefault();
-    panel.hidden = !panel.hidden;
-});
+function conectar(boton, panel) {
+    boton.addEventListener("click", function (e) {
+        e.preventDefault();
+        const estabaCerrado = panel.hidden;
+        paneles.forEach(function (p) {
+            p.hidden = true;
+        });
+        panel.hidden = !estabaCerrado;
+    });
+}
 
-panel.querySelector(".cerrar").addEventListener("click", function () {
-    panel.hidden = true;
+conectar(botones[0], document.getElementById("panel-que-es"));
+conectar(botones[1], document.getElementById("panel-como"));
+conectar(botones[2], document.getElementById("panel-faq"));
+
+document.querySelectorAll(".cerrar").forEach(function (b) {
+    b.addEventListener("click", function () {
+        b.closest(".panel").hidden = true;
+    });
 });
