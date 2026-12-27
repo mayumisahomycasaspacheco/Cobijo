@@ -446,3 +446,11 @@ main p {
     top: 195px;
     right: 12px;
 }
+
+.caracol {
+    position: absolute;
+    right: 0%;
+    bottom: 1%;
+    width: 230px;
+    height: auto;
+}
