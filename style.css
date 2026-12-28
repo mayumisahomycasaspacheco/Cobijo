@@ -454,3 +454,59 @@ main p {
     width: 230px;
     height: auto;
 }
+
+.premio {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s, transform 0.3s;
+}
+
+.premio.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: none;
+}
+
+.circulo {
+    position: relative;
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background: #FFFBF2;
+    border: 2px solid #E9DFC0;
+}
+
+.circulo::before {
+    content: "";
+    position: absolute;
+    inset: 6px;
+    border: 2px dashed #94A9BC;
+    border-radius: 50%;
+}
+
+.circulo::after {
+    content: "♥";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
+    color: #B5272D;
+}
+
+.premio .etiqueta {
+    font-size: 0.85rem;
+    padding: 1px 10px;
+    border-width: 2px;
+}
+
+.premio { z-index:5; }
+
+.p1 { top: 208px; right: -121px;}
+.p2 { top: 90px; right: -111px;}
+.p3 { top: 60px; right: -7px;}

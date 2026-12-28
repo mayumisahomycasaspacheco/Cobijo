@@ -38,3 +38,13 @@ document.querySelectorAll(".cerrar").forEach(function (b) {
         b.closest(".panel").hidden = true;
     });
 });
+
+const botonPremios = document.getElementById("boton-premios");
+const premios = document.querySelectorAll(".premio");
+
+botonPremios.addEventListener("click", function (e) {
+    e.preventDefault();
+    premios.forEach(function (p) {
+        p.classList.toggle("visible");
+    });
+});
