@@ -4,7 +4,7 @@ A cozy one-screen website for a free workshop where teens in Lima build their fi
 ![Cobijo](https://cdn.hackclub.com/01a2be7b-273e-7094-b491-3b2683a5bcde/captura_de_pantalla_2026-12-27_225741.png)
 
 ## How to run it
-1. Open the live page: https://mayumisahomycasaspacheco.github.io/Cobijo/
+Open the live page: https://mayumisahomycasaspacheco.github.io/Cobijo/
 
 ## Features
 - **One-screen scene:** logo, tagline and an email sign-up form with a little "¡anótate aquí!" sign.
